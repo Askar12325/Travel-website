@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelHub - Your Ultimate Travel Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">✈</div>
+                <span class="logo-text">TravelHub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="#packages" class="nav-link">Packages</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="btn-primary">Book Now</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-bg" style="background-image: url('hero.jpg');"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Discover Your Next Adventure</h1>
+                <p class="hero-subtitle">Explore breathtaking destinations around the world with our expertly curated travel packages</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary btn-lg">Explore Destinations</button>
+                    <button class="btn-secondary btn-lg">View Packages</button>
+                </div>
+                
+                <div class="search-box">
+                    <div class="search-item">
+                        <label>Destination</label>
+                        <input type="text" placeholder="Where do you want to go?">
+                    </div>
+                    <div class="search-item">
+                        <label>Date</label>
+                        <input type="date">
+                    </div>
+                    <div class="search-item">
+                        <label>Travelers</label>
+                        <select>
+                            <option>1 Person</option>
+                            <option>2 People</option>
+                            <option>3-5 People</option>
+                            <option>6+ People</option>
+                        </select>
+                    </div>
+                    <button class="btn-search">Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3>500+ Destinations</h3>
+                    <p>Explore amazing places across all continents</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Best Prices</h3>
+                    <p>Get the best deals and exclusive discounts</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Secure Booking</h3>
+                    <p>Safe and secure payment methods</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3>Expert Guides</h3>
+                    <p>Professional local guides for every trip</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular Destinations</h2>
+                <p class="section-subtitle">Explore our most loved travel destinations</p>
+            </div>
+            
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="paris.jpg" alt="Paris">
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-header">
+                            <h3>Paris, France</h3>
+                            <span class="rating">⭐ 4.9</span>
+                        </div>
+                        <p>Experience the city of lights with its iconic landmarks and romantic atmosphere</p>
+                        <div class="destination-footer">
+                            <span class="price">From $1,299</span>
+                            <button class="btn-small">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="Bali.jpg" alt="Bali">
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-header">
+                            <h3>Bali, Indonesia</h3>
+                            <span class="rating">⭐ 4.8</span>
+                        </div>
+                        <p>Tropical paradise with stunning beaches and rich cultural heritage</p>
+                        <div class="destination-footer">
+                            <span class="price">From $899</span>
+                            <button class="btn-small">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="tokyo.jpg" alt="Tokyo">
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-header">
+                            <h3>Tokyo, Japan</h3>
+                            <span class="rating">⭐ 4.9</span>
+                        </div>
+                        <p>Modern metropolis blending ancient traditions with futuristic technology</p>
+                        <div class="destination-footer">
+                            <span class="price">From $1,499</span>
+                            <button class="btn-small">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="destination-card">
+                    <div class="destination-img">
+                        <img src="Dubai.jpg" alt="Dubai">
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-header">
+                            <h3>Dubai, UAE</h3>
+                            <span class="rating">⭐ 4.7</span>
+                        </div>
+                        <p>Luxury destination with world-class shopping and stunning architecture</p>
+                        <div class="destination-footer">
+                            <span class="price">From $1,799</span>
+                            <button class="btn-small">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="destination-card">
+                
+                    <div class="destination-img">
+                        <img src="Santorini.jpg" alt="Santorini">
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-header">
+                            <h3>Santorini, Greece</h3>
+                            <span class="rating">⭐ 5.0</span>
+                        </div>
+                        <p>Breathtaking sunsets and stunning white-washed architecture</p>
+                        <div class="destination-footer">
+                            <span class="price">From $1,099</span>
+                            <button class="btn-small">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+            
+                <div class="destination-card"></div>
+                    <div class="destination-img">
+                        <img src="Maldives.jpg" alt="Maldives">
+                    </div>
+                    <div class="destination-content">
+                        <div class="destination-header">
+                            <h3>Maldives</h3>
+                            <span class="rating">⭐ 4.9</span>
+                        </div>
+                        <p>Ultimate beach paradise with crystal-clear waters and luxury resorts</p>
+                        <div class="destination-footer">
+                            <span class="price">From $2,299</span>
+                            <button class="btn-small">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="packages" class="packages">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Travel Packages</h2>
+                <p class="section-subtitle">Choose from our specially curated travel packages</p>
+            </div>
+
+            <div class="packages-grid">
+            
+                <div class="package-card">
+                    <div class="package-badge">Popular</div>
+                    <h3 class="package-title">Adventure Seeker</h3>
+                    <div class="package-price">
+                        <span class="price-amount">$1,499</span>
+                        <span class="price-duration">/ per person</span>
+                    </div>
+                    <ul class="package-features">
+                        <li>✓ 7 Days, 6 Nights</li>
+                        <li>✓ 4-Star Hotel Accommodation</li>
+                        <li>✓ Daily Breakfast & Dinner</li>
+                        <li>✓ Airport Transfers</li>
+                        <li>✓ Guided Tours</li>
+                        <li>✓ Travel Insurance</li>
+                    </ul>
+                    <button class="btn-package">Book Package</button>
+                </div>
+
+                
+                <div class="package-card featured">
+                    <div class="package-badge">Best Value</div>
+                    <h3 class="package-title">Luxury Escape</h3>
+                    <div class="package-price">
+                        <span class="price-amount">$2,999</span>
+                        <span class="price-duration">/ per person</span>
+                    </div>
+                    <ul class="package-features">
+                        <li>✓ 10 Days, 9 Nights</li>
+                        <li>✓ 5-Star Resort Accommodation</li>
+                        <li>✓ All Meals Included</li>
+                        <li>✓ Private Transfers</li>
+                        <li>✓ Personal Guide</li>
+                        <li>✓ Spa & Wellness</li>
+                        <li>✓ Premium Insurance</li>
+                    </ul>
+                    <button class="btn-package">Book Package</button>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-badge">Budget</div>
+                    <h3 class="package-title">Budget Explorer</h3>
+                    <div class="package-price">
+                        <span class="price-amount">$799</span>
+                        <span class="price-duration">/ per person</span>
+                    </div>
+                    <ul class="package-features">
+                        <li>✓ 5 Days, 4 Nights</li>
+                        <li>✓ 3-Star Hotel Accommodation</li>
+                        <li>✓ Daily Breakfast</li>
+                        <li>✓ Airport Pickup</li>
+                        <li>✓ City Tours</li>
+                        <li>✓ Basic Insurance</li>
+                    </ul>
+                    <button class="btn-package">Book Package</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Travelers Say</h2>
+                <p class="section-subtitle">Real experiences from real travelers</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <img src="Customer 3.jpg" alt="Sarah Johnson" class="testimonial-img">
+                    <p class="testimonial-text">"Amazing experience! The team at TravelHub made our honeymoon absolutely perfect. Every detail was taken care of."</p>
+                    <h4 class="testimonial-name">Sarah Johnson</h4>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+
+                
+                <div class="testimonial-card">
+                    <img src="Customer 2.jpg" alt="Michael Chen" class="testimonial-img">
+                    <p class="testimonial-text">"Best travel agency I've worked with. Professional, reliable, and great prices. Highly recommend!"</p>
+                    <h4 class="testimonial-name">Michael Chen</h4>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+
+                
+                <div class="testimonial-card">
+                    <img src="Customer 1.jpg" alt="Emma Williams" class="testimonial-img">
+                    <p class="testimonial-text">"Our family vacation was unforgettable. Thank you TravelHub for making it so special!"</p>
+                    <h4 class="testimonial-name">Emma Williams</h4>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About TravelHub</h2>
+                    <p>With over 15 years of experience in the travel industry, TravelHub has been making dream vacations a reality for thousands of satisfied customers worldwide.</p>
+                    <p>Our team of experienced travel experts is dedicated to providing personalized service, competitive prices, and unforgettable experiences.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>50K+</h3>
+                            <p>Happy Travelers</p>
+                        </div>
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Destinations</p>
+                        </div>
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="About.jpg" alt="About TravelHub">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 Travel Street, Adventure City, TC 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+234 09165551180</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>info@travelhub.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">⏰</div>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Your Phone">
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Select Service</option>
+                            <option>General Inquiry</option>
+                            <option>Booking Assistance</option>
+                            <option>Package Information</option>
+                            <option>Custom Trip Planning</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-block">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <div class="logo-icon">✈</div>
+                        <span class="logo-text">TravelHub</span>
+                    </div>
+                    <p>Your trusted travel partner for unforgettable adventures around the world.</p>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Flight Booking</a></li>
+                        <li><a href="#">Hotel Reservation</a></li>
+                        <li><a href="#">Tour Packages</a></li>
+                        <li><a href="#">Travel Insurance</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive deals and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 TravelHub. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
